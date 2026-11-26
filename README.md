@@ -8,6 +8,9 @@
 
 | 日期 | 主題 | 語言 | 目錄 |
 |---|---|---|---|
+| 2026-11-26 | 左傾紅黑樹 LLRB（插入刪除 / size·rank·kth / 紅黑不變量檢查） | Python / C++ | [`2026-11-26/red-black-tree`](2026-11-26/red-black-tree) |
+| 2026-11-26 | 單純形法（精確有理數 / Bland 規則 / 頂點與射線暴力對拍） | Python / C++ | [`2026-11-26/simplex-linear-programming`](2026-11-26/simplex-linear-programming) |
+| 2026-11-26 | 形式冪級數牛頓迭代（inv / log / exp / sqrt，O(n²) 截斷乘法） | Python / C++ | [`2026-11-26/polynomial-newton-series`](2026-11-26/polynomial-newton-series) |
 | 2026-11-19 | Stoer–Wagner 全局最小割（最大權相鄰生長 / O(n³) 合併頂點 / 網路分割） | Python / C++ | [`2026-11-19/stoer-wagner-min-cut`](2026-11-19/stoer-wagner-min-cut) |
 | 2026-11-19 | 支配樹 Lengauer–Tarjan（半支配點 / eval-link 路徑壓縮 / 控制流分析） | Python / C++ | [`2026-11-19/dominator-tree`](2026-11-19/dominator-tree) |
 | 2026-11-19 | Gomory–Hu 等價流樹（n-1 次最小割 / 點對最小割 = 樹上路徑最小邊） | Python / C++ | [`2026-11-19/gomory-hu-tree`](2026-11-19/gomory-hu-tree) |
