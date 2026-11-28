@@ -8,6 +8,9 @@
 
 | 日期 | 主題 | 語言 | 目錄 |
 |---|---|---|---|
+| 2026-11-28 | 小波矩陣 Wavelet Matrix（區間 kth / count_le / count_range，O(log σ)） | Python / C++ | [`2026-11-28/wavelet-tree`](2026-11-28/wavelet-tree) |
+| 2026-11-28 | 快速子集卷積（分層 zeta / mobius 變換，O(n²·2^n)） | Python / C++ | [`2026-11-28/fast-subset-convolution`](2026-11-28/fast-subset-convolution) |
+| 2026-11-28 | 穩定婚姻 Gale–Shapley（男最優 / 女最優穩定匹配與 n! 暴力對拍） | Python / C++ | [`2026-11-28/stable-marriage`](2026-11-28/stable-marriage) |
 | 2026-11-27 | 拉格朗日插值（綜合除法還原係數 / Horner 多點求值 / 高斯消去對拍） | Python / C++ | [`2026-11-27/lagrange-interpolation`](2026-11-27/lagrange-interpolation) |
 | 2026-11-27 | B 樹 2-3-4（插入刪除 / 借鍵合併 / rank·kth 順序統計） | Python / C++ | [`2026-11-27/b-tree-234`](2026-11-27/b-tree-234) |
 | 2026-11-27 | Delaunay 三角剖分（Bowyer–Watson / 精確 incircle / 空圓與面積驗證） | Python / C++ | [`2026-11-27/delaunay-bowyer-watson`](2026-11-27/delaunay-bowyer-watson) |
