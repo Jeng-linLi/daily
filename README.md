@@ -8,6 +8,9 @@
 
 | 日期 | 主題 | 語言 | 目錄 |
 |---|---|---|---|
+| 2026-11-27 | 拉格朗日插值（綜合除法還原係數 / Horner 多點求值 / 高斯消去對拍） | Python / C++ | [`2026-11-27/lagrange-interpolation`](2026-11-27/lagrange-interpolation) |
+| 2026-11-27 | B 樹 2-3-4（插入刪除 / 借鍵合併 / rank·kth 順序統計） | Python / C++ | [`2026-11-27/b-tree-234`](2026-11-27/b-tree-234) |
+| 2026-11-27 | Delaunay 三角剖分（Bowyer–Watson / 精確 incircle / 空圓與面積驗證） | Python / C++ | [`2026-11-27/delaunay-bowyer-watson`](2026-11-27/delaunay-bowyer-watson) |
 | 2026-11-26 | 左傾紅黑樹 LLRB（插入刪除 / size·rank·kth / 紅黑不變量檢查） | Python / C++ | [`2026-11-26/red-black-tree`](2026-11-26/red-black-tree) |
 | 2026-11-26 | 單純形法（精確有理數 / Bland 規則 / 頂點與射線暴力對拍） | Python / C++ | [`2026-11-26/simplex-linear-programming`](2026-11-26/simplex-linear-programming) |
 | 2026-11-26 | 形式冪級數牛頓迭代（inv / log / exp / sqrt，O(n²) 截斷乘法） | Python / C++ | [`2026-11-26/polynomial-newton-series`](2026-11-26/polynomial-newton-series) |
