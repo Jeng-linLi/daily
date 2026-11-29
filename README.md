@@ -8,6 +8,9 @@
 
 | 日期 | 主題 | 語言 | 目錄 |
 |---|---|---|---|
+| 2026-11-30 | Radix Tree 壓縮前綴樹（邊壓縮 / 分裂與合併 / 前綴計數與列舉） | Python / C++ | [`2026-11-30/radix-tree`](2026-11-30/radix-tree) |
+| 2026-11-30 | 完全持久化並查集（持久化線段樹存 parent/size / 版本時間旅行） | Python / C++ | [`2026-11-30/persistent-union-find`](2026-11-30/persistent-union-find) |
+| 2026-11-30 | 二維區間樹 2D Range Tree（主樹 x + 副樹 y / 矩形和·計數·列舉） | Python / C++ | [`2026-11-30/two-dimensional-range-tree`](2026-11-30/two-dimensional-range-tree) |
 | 2026-11-28 | 小波矩陣 Wavelet Matrix（區間 kth / count_le / count_range，O(log σ)） | Python / C++ | [`2026-11-28/wavelet-tree`](2026-11-28/wavelet-tree) |
 | 2026-11-28 | 快速子集卷積（分層 zeta / mobius 變換，O(n²·2^n)） | Python / C++ | [`2026-11-28/fast-subset-convolution`](2026-11-28/fast-subset-convolution) |
 | 2026-11-28 | 穩定婚姻 Gale–Shapley（男最優 / 女最優穩定匹配與 n! 暴力對拍） | Python / C++ | [`2026-11-28/stable-marriage`](2026-11-28/stable-marriage) |
